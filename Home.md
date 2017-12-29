@@ -16,6 +16,16 @@
 
 - 4 算法详解
 
+  - 4.1 姿态解算-介绍
+
+  - 4.2 姿态解算-硬解
+
+  - 4.3 姿态解算-软解
+
+  - 4.4 PID-介绍
+
+  - 4.5 [PID-调参心得](https://github.com/UESTC404/Quadcopter/wiki/4.5-PID-%E8%B0%83%E5%8F%82%E5%BF%83%E5%BE%97)
+
 - 5 源码介绍
 
   - [5.1 全局变量&宏记录](https://github.com/UESTC404/Quadcopter/wiki/5.1-%E5%85%A8%E5%B1%80%E5%8F%98%E9%87%8F&%E5%AE%8F%E8%AE%B0%E5%BD%95)
