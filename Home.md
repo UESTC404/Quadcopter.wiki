@@ -22,7 +22,7 @@
 
   - 4.3 姿态解算-软解
 
-  - 4.4 PID-介绍
+  - 4.4 [PID-介绍](https://github.com/UESTC404/Quadcopter/wiki/4.4-PID-%E4%BB%8B%E7%BB%8D)
 
   - 4.5 [PID-调参心得](https://github.com/UESTC404/Quadcopter/wiki/4.5-PID-%E8%B0%83%E5%8F%82%E5%BF%83%E5%BE%97)
 
