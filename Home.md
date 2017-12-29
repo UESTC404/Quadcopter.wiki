@@ -16,7 +16,7 @@
 
 - 4 算法详解
 
-  - 4.1 姿态解算-介绍
+  - 4.1 [姿态解算-介绍](https://github.com/UESTC404/Quadcopter/wiki/4.1-%E5%A7%BF%E6%80%81%E8%A7%A3%E7%AE%97-%E4%BB%8B%E7%BB%8D)
 
   - 4.2 姿态解算-硬解
 
