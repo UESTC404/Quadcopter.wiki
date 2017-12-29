@@ -2,7 +2,7 @@
 
 - 1 项目介绍
 
-- 2 四轴飞行器介绍
+- 2 [四轴飞行器介绍](https://github.com/UESTC404/Quadcopter/wiki/2-%E5%9B%9B%E8%BD%B4%E9%A3%9E%E8%A1%8C%E5%99%A8%E4%BB%8B%E7%BB%8D)
 
 - 3 硬件组成
 
