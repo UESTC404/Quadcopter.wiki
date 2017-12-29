@@ -10,7 +10,7 @@
  
   - 3.2 遥控器
  
-  - 3.3 MCU主控
+  - [3.3 MCU主控](https://github.com/UESTC404/Quadcopter/wiki/3.3-MCU%E4%B8%BB%E6%8E%A7)
  
   - [3.4 传感器](https://github.com/UESTC404/Quadcopter/wiki/3.4-%E4%BC%A0%E6%84%9F%E5%99%A8)
 
